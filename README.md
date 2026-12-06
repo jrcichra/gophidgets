@@ -1,4 +1,4 @@
-# gophidgets [![Go Report Card](https://goreportcard.com/badge/github.com/jrcichra/gophidgets)](https://goreportcard.com/report/github.com/jrcichra/gophidgets)
+# gophidgets
 
 Go bindings for the [Phidgets](https://www.phidgets.com/) `libphidget22` C
 library. One Go type per channel class (temperature sensor, voltage input,
