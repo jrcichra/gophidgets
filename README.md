@@ -107,13 +107,47 @@ Also available: `ErrUnknownValue`, `ErrNotAttached`, `ErrClosed`,
 
 ## Supported devices
 
-Accelerometer, BLDC Motor, Capacitive Touch, Current Input, Current Output,
-Data Adapter, DC Motor, Dictionary, Digital Input, Digital Output, Distance
-Sensor, Encoder, Firmware Upgrade, Frequency Counter, Generic, GPS, Gyroscope,
-Hub, Humidity Sensor, IR, LCD, LED Array, Light Sensor, Magnetometer, Motor
-Position Controller, Motor Velocity Controller, PH Sensor, Power Guard,
-Pressure Sensor, RC Servo, RFID, Resistance Input, Sound Sensor, Spatial,
-Stepper, Temperature Sensor, Voltage Input, Voltage Ratio Input, Voltage Output.
+Every channel class in `libphidget22` has a Go type:
+
+- [x] Accelerometer
+- [x] BLDC Motor
+- [x] Capacitive Touch
+- [x] Current Input
+- [x] Current Output
+- [x] Data Adapter
+- [x] DC Motor
+- [x] Dictionary
+- [x] Digital Input
+- [x] Digital Output
+- [x] Distance Sensor
+- [x] Encoder
+- [x] Firmware Upgrade
+- [x] Frequency Counter
+- [x] Generic
+- [x] GPS
+- [x] Gyroscope
+- [x] Hub
+- [x] Humidity Sensor
+- [x] IR
+- [x] LCD
+- [x] LED Array
+- [x] Light Sensor
+- [x] Magnetometer
+- [x] Motor Position Controller
+- [x] Motor Velocity Controller
+- [x] PH Sensor
+- [x] Power Guard
+- [x] Pressure Sensor
+- [x] RC Servo
+- [x] RFID
+- [x] Resistance Input
+- [x] Sound Sensor
+- [x] Spatial
+- [x] Stepper
+- [x] Temperature Sensor
+- [x] Voltage Input
+- [x] Voltage Ratio Input
+- [x] Voltage Output
 
 ## License
 
